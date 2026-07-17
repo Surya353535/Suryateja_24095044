@@ -1,0 +1,21 @@
+# --- source data (documented in README, downloaded separately) ---
+time_series_60min_singleindex.csv
+open-meteo-*.csv
+*.zip
+
+# --- python / notebook cruft ---
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# NOTE: figures/results_table.csv is generated output you DO want to keep.
+# If you use a broad "*.csv" rule, force-add it:  git add -f figures/results_table.csv

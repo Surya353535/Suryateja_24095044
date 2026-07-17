@@ -1,0 +1,22 @@
+# Core scientific stack
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.6
+
+# Time-series & machine learning
+statsmodels>=0.14
+scikit-learn>=1.2
+
+# Covariates
+holidays>=0.30
+
+# Deep learning (LSTM, Part 6)
+tensorflow>=2.12
+
+# ---------------------------------------------------------------------------
+# The notebook was developed on Kaggle, where these are preinstalled.
+# To reproduce the reported numbers EXACTLY, pin the versions from your run:
+#   run  `pip freeze > requirements.lock.txt`  in the Kaggle notebook
+#   and commit that file alongside this one.
+# ---------------------------------------------------------------------------
