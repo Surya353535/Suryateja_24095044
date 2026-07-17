@@ -98,7 +98,6 @@ training is not fully deterministic.
 ```
 .
 ├── notebook.ipynb          # end-to-end pipeline (Parts 1–7)
-├── report.pdf              # written report (Part 8)
 ├── README.md               # project documentation
 ├── requirements.txt        # dependencies
 └── results/                # plots + results_table.csv (generated on run)
